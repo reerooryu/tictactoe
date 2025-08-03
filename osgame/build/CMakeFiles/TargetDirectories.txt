@@ -1,0 +1,3 @@
+/home/beyondcode/class/cpp/Ryu/osgame/build/CMakeFiles/osgame.dir
+/home/beyondcode/class/cpp/Ryu/osgame/build/CMakeFiles/edit_cache.dir
+/home/beyondcode/class/cpp/Ryu/osgame/build/CMakeFiles/rebuild_cache.dir

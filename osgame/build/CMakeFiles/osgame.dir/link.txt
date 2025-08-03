@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/osgame.dir/src/game.cpp.o CMakeFiles/osgame.dir/src/field.cpp.o -o osgame 
